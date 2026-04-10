@@ -1,0 +1,18 @@
+# Ignore vendor blobs — proprietary, do not commit
+vendor/
+
+# Build output
+out/
+
+# ccache
+.ccache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
